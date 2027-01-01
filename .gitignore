@@ -1,0 +1,19 @@
+# Code only: ignore everything, then let scripts and shaders back in.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/Assets/
+
+/Assets/**
+!/Assets/**/
+!/Assets/**/*.cs
+!/Assets/**/*.cs.meta
+!/Assets/**/*.shader
+!/Assets/**/*.shader.meta
+!/Assets/**/*.hlsl
+!/Assets/**/*.hlsl.meta
+
+# Unity's recovery and template files
+/Assets/_Recovery/
+/Assets/TutorialInfo/
